@@ -501,7 +501,7 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
     <a class="back-link" href="#">← All cases</a>
     <div class="case-cover cover-approvy"><img src="assets/approvy/approvy-logo.webp" data-full="assets/approvy/approvy-logo.png" alt="Approvy logo" width="1024" height="267"></div>
     <div class="case-head">
-      <h1>Approvy - Product Case Study</h1>
+      <h1>Approvy - Product case study</h1>
     </div>
 
     <div class="case-layout">
@@ -1281,7 +1281,7 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
     var want = ROOT + (target === 'home' ? '' : target + '/') + (section ? '#' + section.id : '');
     if (location.pathname + location.hash !== want){ try { history.replaceState(null, '', want); } catch (e) {} }
     var pageHeading = document.querySelector('#page-' + target + ' h1');
-    document.title = target === 'home' || !pageHeading ? 'Yen Tran | Product' : pageHeading.textContent + ' | Yen Tran';
+    document.title = target === 'home' || !pageHeading ? 'Yen Tran | Product' : pageHeading.textContent.replace(/ - Product case study$/, '') + ' - Product case study | Yen Tran';
     var show = function(){
       pages.forEach(function(p){
         var pg = document.getElementById('page-' + p);
