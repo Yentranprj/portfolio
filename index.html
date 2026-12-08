@@ -415,6 +415,13 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
 .lightbox img{animation:lbZoom var(--dur-medium) var(--ease-out);}
 @keyframes lbFade{from{opacity:0;}}
 @keyframes lbZoom{from{opacity:0;transform:scale(.96);}}
+/* ---- motion.ed guide: masking + offset on case entry, scroll fade-up for figures (off under reduced motion) ---- */
+.case-cover img{animation:maskIn var(--dur-draw) var(--ease-out) backwards;}
+@keyframes maskIn{from{clip-path:inset(0 100% 0 0);}to{clip-path:inset(0);}}
+.case-head{animation:riseIn var(--dur-slow) var(--ease-out) .12s backwards;}
+@supports (animation-timeline: view()){
+  .case-body figure img{animation:riseIn linear both;animation-timeline:view();animation-range:entry 0% entry 50%;}
+}
 /* browsers without light-dark() (before about 2024) get the light theme */
 @supports not (color: light-dark(black, white)){
   :root{--color-bg:var(--edhas-paper);--color-text:var(--edhas-ink);--color-text-muted:var(--neutral-44);--color-text-subtle:var(--neutral-50);--color-border:oklch(16% .005 80 / .14);--color-accent:var(--edhas-blue);--color-highlight:var(--edhas-periwinkle);--color-case-approvy:oklch(48% .238 298);--color-case-expense:oklch(50.8% .118 165.6);--color-avatar-bg:transparent;}
