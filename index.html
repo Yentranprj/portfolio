@@ -194,7 +194,7 @@ section.cases > .label{
   letter-spacing:var(--tracking-label);margin-bottom:var(--gap-inline);
 }
 a.case-row{
-  display:grid;grid-template-columns:36px 20px minmax(0,1fr);gap:var(--gap-stack);align-items:center;
+  display:grid;grid-template-columns:36px 32px minmax(0,1fr);gap:var(--gap-stack);align-items:center;
   padding:var(--gap-stack) var(--gap-snug);margin:0 calc(var(--gap-snug) * -1);color:inherit;
   border-radius:var(--radius-md);
   animation:riseIn var(--dur-slow) var(--ease-out) backwards;
@@ -213,10 +213,7 @@ a.case-row:hover .case-num{color:var(--case-color, var(--color-accent));}
   font-variant-numeric:lining-nums tabular-nums;transition:color var(--dur-base);
 }
 .case-icon{display:flex;align-items:center;justify-content:center;}
-.case-icon svg{width:20px;height:20px;flex-shrink:0;}
-.case-icon.ci-green svg{color:var(--color-case-approvy);}
-.case-icon.ci-blue svg{color:var(--color-case-chatbot);}
-.case-icon.ci-amber svg{color:var(--color-case-expense);}
+.case-icon img{width:32px;height:32px;object-fit:contain;} /* app logo */
 a.case-row .title{font-family:var(--font-display);font-size:var(--text-lg);font-weight:var(--weight-display);line-height:var(--leading-snug);margin:0 0 var(--gap-hair);color:var(--color-text);transition:color var(--dur-base);}
 a.case-row .title,a.case-row .meta{overflow-wrap:anywhere;}
 a.case-row .meta{font-size:var(--text-xs);color:var(--color-text-muted);margin:0;}
@@ -473,7 +470,7 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
 
       <a class="case-row" href="#expense-app">
         <span class="case-num">01</span>
-        <div class="case-icon ci-amber"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M152,120H136V56h8a32,32,0,0,1,32,32,8,8,0,0,0,16,0,48.05,48.05,0,0,0-48-48h-8V24a8,8,0,0,0-16,0V40h-8a48,48,0,0,0,0,96h8v64H104a32,32,0,0,1-32-32,8,8,0,0,0-16,0,48.05,48.05,0,0,0,48,48h16v16a8,8,0,0,0,16,0V216h16a48,48,0,0,0,0-96Zm-40,0a32,32,0,0,1,0-64h8v64Zm40,80H136V136h16a32,32,0,0,1,0,64Z"/></svg></div>
+        <div class="case-icon ci-amber"><img src="assets/expense-app/sola-icon.svg" alt=""></div>
         <div>
           <p class="title">Sola</p>
           <p class="meta">Built end-to-end · budgets, transactions, goals</p>
@@ -482,7 +479,7 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
 
       <a class="case-row" href="#approvy">
         <span class="case-num">02</span>
-        <div class="case-icon ci-green"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg></div>
+        <div class="case-icon ci-green"><img src="assets/approvy/approvy-mark.png" alt=""></div>
         <div>
           <p class="title">Approvy</p>
           <p class="meta">Led a team of five · 8 user interviews to PRD and mockups</p>
@@ -491,7 +488,7 @@ body:has(#page-expense-app:not([hidden])) .read-progress{background:var(--color-
 
       <a class="case-row" href="#chatbot">
         <span class="case-num">03</span>
-        <div class="case-icon ci-blue"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></svg></div>
+        <div class="case-icon ci-blue"><img src="assets/chatbot/chatbot-mark.svg" alt=""></div>
         <div>
           <p class="title">Lead qualification chatbot</p>
           <p class="meta">Growth team · 48-hour replies to instant · 670 leads, 176 SALs</p>
